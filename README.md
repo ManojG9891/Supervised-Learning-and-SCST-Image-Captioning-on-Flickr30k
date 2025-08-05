@@ -79,8 +79,10 @@ The project demonstrates that fine-tuning an image captioning model with SCST ca
 7.  Pennington, J., Socher, R., & Manning, C. D. (2014). GloVe: Global Vectors for Word Representation. In Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP) (pp. 1532-1543).
 8.  Young, P., Lai, A., Hodosh, M., & Hockenmaier, J. (2014). From Image Descriptions to Visual Denotations: New Similarity Metrics for Semantic Inference over Event Descriptions. In Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (ACL) (pp. 616-625).
 9. Rennie, S. J., Marcheret, E., Mroueh, Y., Ross, J., & Goel, V. (2017). Self-critical Sequence Training for Image Captioning. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR) (pp. 7008-7024).
-10. Flickr30k Dataset:	https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part00
-                        https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part01
-                        https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part02
+10. Flickr30k Dataset:
+    *   To view :
+    [https://www.kaggle.com/datasets/hsankesara/flickr-image-dataset](https://www.kaggle.com/datasets/hsankesara/flickr-image-dataset).
+    *   To Download :
+    [https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part00](https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part00)  ,  [https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part01](https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part01)  ,  [https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part02](https://github.com/awsaf49/flickr-dataset/releases/download/v1.0/flickr30k_part02)
 
 
